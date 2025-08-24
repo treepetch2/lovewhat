@@ -1,0 +1,128 @@
+    * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+    body {
+            text-align: center;
+            font-family: 'Mali', cursive;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+            overflow-x: hidden;
+        }
+
+    h1 {
+            margin-bottom: 40px;
+            font-size: clamp(24px, 5vw, 48px);
+        }
+        
+    h2 {
+            margin-top: 150px;
+            font-size: 0.9rem;
+            color: #9b4b56;
+        }
+
+    #buttons {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-top: 20px;
+            max-width: 650px;
+        }
+
+    .lovee, .nolove {
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+
+    .lovee {
+            background: linear-gradient(135deg, #ff512f, #dd2476);
+            box-shadow: 0 6px #b31b58;
+            color: #ffdde1;
+            width: 20vw;
+            height: 10vh;
+        }
+
+    .nolove {
+            background-color: rgb(213, 213, 213);
+            box-shadow: 0 6px #b9afb3;
+            color: #986083;
+            padding: 10px 20px;
+        }
+
+    .lovee:hover, .nolove:hover {
+            transform: scale(1.2);
+        }
+
+    .bigger {
+            font-size: 2rem;
+            width: 30vw;
+            height: 15vh;
+        }
+
+    .evenBigger {
+            font-size: 3rem;
+            width: 50vw;
+            height: 25vh;
+        }
+
+    .huge {
+            font-size: 4rem;
+            width: 70vw;
+            height: 35vh;
+        }
+
+    .giant {
+            font-size: 5rem;
+            width: 80vw;
+            height: 40vh;
+        }
+
+    .fullscreen {
+            font-size: clamp(50px, 10vw, 100px);
+            width: 100vw;
+            height: 100vh;
+            border-radius: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+        }
+
+    .hidden {
+            display: none;
+        }
+
+    iframe {
+            position: fixed;
+            top: 0;
+            left: 0;
+            border: none;
+            width: 100vw;
+            height: 100vh;
+            z-index: 999;
+        }
+
+    @media (max-width: 480px) {
+            #buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .lovee, .nolove {
+                width: 70%;
+            }
+        }
